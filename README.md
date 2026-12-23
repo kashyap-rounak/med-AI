@@ -69,3 +69,12 @@ docker compose ps
 ```
 
 The dashboard and API share the CPU image and mount data and model weights read-only. Open http://127.0.0.1:8501 and http://127.0.0.1:8000/docs. Only the dashboard receives optional Gemini settings at runtime. Stop both services with `docker compose down`. Health checks confirm HTTP availability. Use **Analyze Case** on an example to exercise the models.
+
+| Purpose | Command |
+|---|---|
+| Activate environment | `.\.venv\Scripts\Activate.ps1` |
+| Run complete project | `python launch.py` |
+| Run tests | `python -m pytest -q` |
+| Install dependencies | `python -m pip install -r requirements.txt` |
+| Download AI models | `python -m scripts.fetch_weights` |
+| Download sample X-rays | `python -m scripts.chest_sample` |
