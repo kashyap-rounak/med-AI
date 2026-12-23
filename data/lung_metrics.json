@@ -1,0 +1,23 @@
+{
+  "dataset": "Famatsu123/montgomery-shenzhen-tuberculosis-cxr",
+  "revision": "4f02780016fe097c1f0919b14909ef50f261d5d1",
+  "weights": "019b167eac6b729fc1bb92bbbc185fc1730aaa65819f4e3fe718186cadc044fc",
+  "images": 138,
+  "resolution": 512,
+  "target": "Combined lungs",
+  "bootstrap_samples": 5000,
+  "dice": {
+    "mean": 0.8726815783643657,
+    "ci95": [
+      0.8686213085802355,
+      0.8766596072241304
+    ]
+  },
+  "iou": {
+    "mean": 0.7748839554825644,
+    "ci95": [
+      0.7685687793016964,
+      0.7810717434882494
+    ]
+  }
+}

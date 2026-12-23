@@ -1,0 +1,101 @@
+{
+  "dataset": "ChestMNIST 224",
+  "revision": "f61b532bf84207104275b57eed230f3be0cc1ca9",
+  "weights": "1a914ae802170187a4852e594708206c12468eeeefd66aa4e8e26141649d61a4",
+  "validation": 1000,
+  "test": 1000,
+  "pixel_overlap": 0,
+  "labels": {
+    "Atelectasis": {
+      "slope": 0.25608929991722107,
+      "intercept": -2.083516836166382,
+      "cutoff": 0.10545754432678223,
+      "validation_positive": 98,
+      "test_positive": 105,
+      "auc": 0.6525778132482043,
+      "average_precision": 0.14977759851957245,
+      "brier_raw": 0.23880775272846222,
+      "brier": 0.09204751253128052,
+      "sensitivity": 0.580952380952381,
+      "specificity": 0.6223463687150838
+    },
+    "Cardiomegaly": {
+      "slope": 0.2257225662469864,
+      "intercept": -3.848353862762451,
+      "cutoff": 0.02506016194820404,
+      "validation_positive": 17,
+      "test_positive": 26,
+      "auc": 0.70170589164429,
+      "average_precision": 0.05987636834668417,
+      "brier_raw": 0.2053142488002777,
+      "brier": 0.025163140147924423,
+      "sensitivity": 0.34615384615384615,
+      "specificity": 0.8069815195071869
+    },
+    "Effusion": {
+      "slope": 0.5607722401618958,
+      "intercept": -2.0193753242492676,
+      "cutoff": 0.22705982625484467,
+      "validation_positive": 115,
+      "test_positive": 111,
+      "auc": 0.7513148694251057,
+      "average_precision": 0.23497605713558722,
+      "brier_raw": 0.2146756500005722,
+      "brier": 0.09435681998729706,
+      "sensitivity": 0.45045045045045046,
+      "specificity": 0.8526434195725534
+    },
+    "Pneumonia": {
+      "slope": 0.3642408847808838,
+      "intercept": -3.3415355682373047,
+      "cutoff": 0.03654584288597107,
+      "validation_positive": 14,
+      "test_positive": 10,
+      "auc": 0.686868686868687,
+      "average_precision": 0.026149351020995026,
+      "brier_raw": 0.04827064275741577,
+      "brier": 0.00986462738364935,
+      "sensitivity": 0.0,
+      "specificity": 0.9656565656565657
+    },
+    "Pneumothorax": {
+      "slope": 0.5650800466537476,
+      "intercept": -0.8143031597137451,
+      "cutoff": 0.10061314702033997,
+      "validation_positive": 47,
+      "test_positive": 51,
+      "auc": 0.7175768094382114,
+      "average_precision": 0.14108016192422773,
+      "brier_raw": 0.04728041961789131,
+      "brier": 0.04676755145192146,
+      "sensitivity": 0.3137254901960784,
+      "specificity": 0.934668071654373
+    },
+    "Consolidation": {
+      "slope": 0.44923174381256104,
+      "intercept": -2.511042594909668,
+      "cutoff": 0.11248944699764252,
+      "validation_positive": 41,
+      "test_positive": 36,
+      "auc": 0.796853388658368,
+      "average_precision": 0.10928603256653303,
+      "brier_raw": 0.11814086884260178,
+      "brier": 0.03344340622425079,
+      "sensitivity": 0.3055555555555556,
+      "specificity": 0.9190871369294605
+    },
+    "Edema": {
+      "slope": 0.6243938207626343,
+      "intercept": -3.7875003814697266,
+      "cutoff": 0.06329315900802612,
+      "validation_positive": 19,
+      "test_positive": 21,
+      "auc": 0.7734812004474926,
+      "average_precision": 0.07938011590563196,
+      "brier_raw": 0.19187358021736145,
+      "brier": 0.02014969289302826,
+      "sensitivity": 0.14285714285714285,
+      "specificity": 0.9611848825331971
+    }
+  }
+}
